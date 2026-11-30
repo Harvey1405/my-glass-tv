@@ -1,0 +1,16 @@
+name: my_glass_tv
+description: My Glass TV
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  video_player: ^2.9.0
+  chewie: ^1.8.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/config.json
