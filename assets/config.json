@@ -1,0 +1,6 @@
+{
+  "serverUrl": "http://YOUR-SERVER:8080",
+  "username": "YOUR-USER",
+  "password": "YOUR-PASS",
+  "appName": "My Glass TV"
+}
